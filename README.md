@@ -125,8 +125,7 @@ python3 -m unittest discover -s tests
 ```
 
 The tests use the project in `workspace`, or the one named in `CHECKER_WORKSPACE`. The registry accepts
-results only from approved commits of this repository. After a change to `main`, scheduled maintenance
-resumes once the new commit is approved.
+results only from approved commits of this repository.
 
 ## Nightly maintenance
 
@@ -138,12 +137,6 @@ then requested rechecks. Excess tasks remain queued.
 
 At most five tasks run in parallel. Each proof has a separate build, independent kernel
 checks and a signed result. A failed task does not cancel the other tasks.
-
-| Command | Scope |
-|---|---|
-| `gh workflow run maintenance.yml -f task=nightly` | Run the full batch |
-| `gh workflow run maintenance.yml` | Process one queued task |
-| `gh workflow run maintenance.yml -f task=recheck -f certificate=CERT-...v1` | Recheck one certificate |
 
 ## License
 
