@@ -4,8 +4,7 @@ Checks that a Lean 4 solution proves or disproves a registered problem in contro
 it as a GitHub Actions workflow in their own repository. If the solution passes, the workflow sends a
 signed result to the registry, which publishes a certificate.
 
-The registry is at [controlproofs.com](https://controlproofs.com). Its records may be removed
-before the permanent registry opens.
+The registry is at [controlproofs.com](https://controlproofs.com).
 
 ## Submit a solution
 
