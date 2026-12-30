@@ -69,7 +69,7 @@ jobs:
           path: verdict
       - name: Report to the registry
         env:
-          REGISTRY: https://lean-controls-site-staging.adam-thorpe-g.workers.dev   # the test site
+          REGISTRY: https://controlproofs.com
           STATEMENT_KEY: ${{ secrets.key }}
           # From the registry by way of `pick`, so `compile` cannot answer for another statement.
           STATEMENT_ID: ${{ inputs.id }}

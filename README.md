@@ -4,8 +4,8 @@ Checks that a Lean 4 solution proves or disproves a registered problem in contro
 it as a GitHub Actions workflow in their own repository. If the solution passes, the workflow sends a
 signed result to the registry, which publishes a certificate.
 
-The registry is at a [test address](https://lean-controls-site-staging.adam-thorpe-g.workers.dev). Its
-records may be removed before the permanent registry opens.
+The registry is at [controlproofs.com](https://controlproofs.com). Its records may be removed
+before the permanent registry opens.
 
 ## Submit a solution
 
@@ -54,7 +54,7 @@ Create a project with the Lean and Mathlib versions that the problem names. This
 downloads several gigabytes.
 
 ```bash
-git clone https://github.com/ajthor/lean-controls-checker
+git clone https://github.com/controlproofs/lean-controls-checker
 cd lean-controls-checker
 mkdir workspace
 cd workspace
@@ -82,8 +82,8 @@ Check a solution to a registered problem:
 
 ```bash
 python3 checker.py check \
-  --registry https://lean-controls-site-staging.adam-thorpe-g.workers.dev \
-  --problem 2612.00005v3 --solution ../my-solution --out out --no-sandbox
+  --registry https://controlproofs.com \
+  --problem <problem ID> --solution ../my-solution --out out --no-sandbox
 ```
 
 The verdict is printed and written to `out/result.json`. On Linux with `bubblewrap` installed, omit

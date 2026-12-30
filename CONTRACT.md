@@ -89,7 +89,7 @@ those with a comment. A comment on each main theorem therefore makes the outline
         permissions:
           contents: read
           id-token: write
-        uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@<approved commit>
+        uses: controlproofs/lean-controls-checker/.github/workflows/certify.yml@<approved commit>
         with:
           problem: 2612.00001v1
 
@@ -119,7 +119,7 @@ Put each solution in its own folder, with its own `Solution.lean`, `SOLUTION.md`
         permissions:
           contents: read
           id-token: write
-        uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@<approved commit>
+        uses: controlproofs/lean-controls-checker/.github/workflows/certify.yml@<approved commit>
         with:
           problem: ${{ matrix.problem }}
           path: ${{ matrix.path }}

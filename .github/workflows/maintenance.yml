@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
       - id: plan
         env:
-          REGISTRY: https://lean-controls-site-staging.adam-thorpe-g.workers.dev
+          REGISTRY: https://controlproofs.com
           TASK: ${{ github.event_name == 'schedule' && 'nightly' || inputs.task }}
           CERTIFICATE: ${{ inputs.certificate }}
         run: python3 maintenance.py plan

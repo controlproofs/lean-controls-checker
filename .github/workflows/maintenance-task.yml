@@ -11,7 +11,7 @@ on:
 permissions: {}
 
 env:
-  REGISTRY: https://lean-controls-site-staging.adam-thorpe-g.workers.dev   # the test site
+  REGISTRY: https://controlproofs.com
 
 jobs:
   pick:
